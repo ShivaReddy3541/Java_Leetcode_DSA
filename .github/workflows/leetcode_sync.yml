@@ -8,6 +8,9 @@ on:
 permissions:              # <--- ADDED THIS SECTION
   contents: write         # Grants permission to commit files to the repo
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
